@@ -1,0 +1,13 @@
+# arquivos gerados pelo LaTeX (o main.pdf fica versionado)
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
